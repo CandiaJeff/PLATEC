@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.yellow-bg {
+    background-color: #f4c20d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* LANDING PAGE */
+.container {
+    background-color: #f4c20d;
+    height: 100vh;
+    text-align: center;
+    padding-top: 120px;
+
+}
+
+.container h1 {
+    color: black;
+    margin-top: 0px;
+    margin-bottom: 40px;
+}
+
+
+.container .icon {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 900;
+   
+}
+
+.card {
+    background: black;
+    color: white;
+    width: 500px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+button {
+    background-color: #f4c20d;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* LOGIN PAGE */
+.login-container {     
+    text-align: absolute;   
+}
+.email{
+    margin-left: 1px;
+}
+.sign-in {
+   padding-top: 0px;
+}
+
+
+.login-card {
+    background: black;
+    color: white;
+    padding: 25px;
+    width: 450px;
+    margin: 10px auto;
+    border-radius: 8px;
+}
+
+.login-card h2 {
+    color: #f4c20d;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+.login-card p {
+    margin-top: 0px;
+    margin-bottom: 40px;
+}
+
+
+.login-card input {
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0 ;
+    border-radius: 10px;
+    border: none;
+    background: #f5e2a8;
+}
+
+.login-card button {
+    background-color: #f4c20d;
+    border: none;
+    padding: 12px;
+    margin-left: 30px;
+    margin-top: 15px;
+    width: 85%;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+
+#error-message {
+    color: red;
+    margin-top: 10px;
+}
+
+/* DASHBOARD */
+.dashboard {
+    text-align: center;
+    padding-top: 150px;
+}

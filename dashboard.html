@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="yellow-bg">
+
+    <div class="nav">
+        <div class="logo">📋 ATT</div>
+        <div class="menu">
+            <a class="active">Dashboard</a>
+            <a>Students</a>
+            <a>Attendance</a>
+            <a>Reports</a>
+        </div>
+    </div>
+
+    <div class="dashboard-container">
+        <h1>DASHBOARD</h1>
+        <p>Overview of Today's Attendance</p>
+
+        <div class="cards">
+            <div class="card-box">
+                <h3>Total Students</h3>
+                <h2>150</h2>
+            </div>
+
+            <div class="card-box">
+                <h3>Present Today</h3>
+                <h2>95</h2>
+            </div>
+
+            <div class="card-box">
+                <h3>Absent Today</h3>
+                <h2>18</h2>
+            </div>
+
+            <div class="card-box">
+                <h3>Late Arrivals</h3>
+                <h2>6</h2>
+            </div>
+        </div>
+
+        <div class="recent">
+            <h2>Recent Attendance</h2>
+            <ul>
+                <li>John Doe — Present</li>
+                <li>Ella Cruz — Late</li>
+                <li>River Lake — Absent</li>
+            </ul>
+        </div>
+
+        <br>
+        <form action="/logout" method="GET">
+            <button>Logout</button>
+        </form>
+    </div>
+
+</body>
+</html>

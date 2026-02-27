@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="yellow-bg">
+
+    <div class="login-container">
+
+        <div class="login-icon" style="text-align: center;">📋</div>
+        <h1 style="text-align: center;">ADMIN PORTAL</h1>
+
+        <div class="login-card">
+            <h2 class="sign-in">Sign In</h2>
+            <p>Enter your credentials</p>
+
+            <form action="/admin-login" method="POST">
+                  <label class="email">Email</label>
+                <input type="email" name="email" required style="align-items: center;">
+
+                <label>Password</label>
+                <input type="password" name="password" required>
+
+                <button type="submit">Sign In</button>
+            </form>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+
+    const response = await fetch("/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, password })
+    });
+
+    const data = await response.json();
+
+    if (data.success) {
+        window.location.href = "dashboard.html";
+    } else {
+        alert("Invalid credentials");
+    }
+});
+</script>
+
+            <p id="error-message"></p>
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
